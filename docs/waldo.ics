@@ -220,6 +220,16 @@ DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
  6a96cd9090a91685e86314c5/tickets
 END:VEVENT
 BEGIN:VEVENT
+UID:6b0f0433598baf9a86c34810@onthestage.tickets
+DTSTAMP:20261202T023429Z
+DTSTART:20270221T190000Z
+DTEND:20270221T210000Z
+SUMMARY:Tom DiMenna Presents: Story Songs of the 70's Winter
+LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
+DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
+ 6b06e0a3ccb2e26c90dae0f6/tickets
+END:VEVENT
+BEGIN:VEVENT
 UID:6afb1b7a7f89ef66eeef717c@onthestage.tickets
 DTSTAMP:20261116T220407Z
 DTSTART:20270320T233000Z
