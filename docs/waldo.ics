@@ -250,4 +250,14 @@ LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
 DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
  6afafe6ce495d416479f8f52/tickets
 END:VEVENT
+BEGIN:VEVENT
+UID:6b187b1c8c0c483b11773327@onthestage.tickets
+DTSTAMP:20261209T112533Z
+DTSTART:20270723T233000Z
+DTEND:20270724T013000Z
+SUMMARY:John Waters: Let's Take Over the World (For One Night Only!)
+LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
+DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
+ 6b0dc2e3faa6e41654d453a5/tickets
+END:VEVENT
 END:VCALENDAR
