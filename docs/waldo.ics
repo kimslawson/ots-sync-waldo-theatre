@@ -240,6 +240,16 @@ DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
  6adb4bb0bf6b1e0fa4741e0a/tickets
 END:VEVENT
 BEGIN:VEVENT
+UID:6b1d3888399ac0dd29d3e9f1@onthestage.tickets
+DTSTAMP:20261213T042855Z
+DTSTART:20270408T233000Z
+DTEND:20270409T013000Z
+SUMMARY:Windborne
+LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
+DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
+ 6b10994bbaad590b911822a1/tickets
+END:VEVENT
+BEGIN:VEVENT
 UID:6afdc012467b5ab3cf9a8e14@onthestage.tickets
 DTSTAMP:20261119T072731Z
 DTSTART:20270717T233000Z
