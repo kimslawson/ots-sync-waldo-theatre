@@ -200,6 +200,16 @@ DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
  6af24643708d56eb73bd9e40/tickets
 END:VEVENT
 BEGIN:VEVENT
+UID:6b1fdab3b4ff4fa889ba2ed7@onthestage.tickets
+DTSTAMP:20261214T140855Z
+DTSTART:20270207T190000Z
+DTEND:20270207T210000Z
+SUMMARY:The A-Word: The Future of Aging
+LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
+DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
+ 6b104afe542eca43a5a8a7e2/tickets
+END:VEVENT
+BEGIN:VEVENT
 UID:6ae3b2314fe4674aea052cb6@onthestage.tickets
 DTSTAMP:20261109T212755Z
 DTSTART:20270213T003000Z
@@ -238,6 +248,16 @@ SUMMARY:The Walker Roaders
 LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
 DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
  6adb4bb0bf6b1e0fa4741e0a/tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fda9e8d6465e8ad488559@onthestage.tickets
+DTSTAMP:20261214T140855Z
+DTSTART:20270404T233000Z
+DTEND:20270405T013000Z
+SUMMARY:History That Doesn’t Suck! with Prof. Greg Jackson
+LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
+DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
+ 6b133f2b91b7dd2ee042a40d/tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:6b1d3888399ac0dd29d3e9f1@onthestage.tickets
