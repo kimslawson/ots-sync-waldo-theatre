@@ -251,6 +251,24 @@
    "start": "20270307T190000Z",
    "title": "Won't You Be My Neighbor?",
    "url": "https://www.onthestage.tickets/show/the-waldo-theatre/6b105138a17e3e28672f81fe/tickets"
+  },
+  "6b256820d848285a304646dd": {
+   "end": "20270117T230000Z",
+   "location": "The Waldo Theatre, 916 Main Street, Waldoboro, ME 04572",
+   "show": "6b21a0d2edaf42be964797ef",
+   "stamp": "20261218T215956Z",
+   "start": "20270117T210000Z",
+   "title": "Live & Local",
+   "url": "https://www.onthestage.tickets/show/the-waldo-theatre/6b21a0d2edaf42be964797ef/tickets"
+  },
+  "6b256b453b175107860b7ffb": {
+   "end": "20270717T210000Z",
+   "location": "The Waldo Theatre, 916 Main Street, Waldoboro, ME 04572",
+   "show": "6afafe6ce495d416479f8f52",
+   "stamp": "20261218T215956Z",
+   "start": "20270717T190000Z",
+   "title": "Bonnie \"Prince\" Billy with Special Guests Tim Eriksen & Peter Irvine",
+   "url": "https://www.onthestage.tickets/show/the-waldo-theatre/6afafe6ce495d416479f8f52/tickets"
   }
  },
  "version": 1

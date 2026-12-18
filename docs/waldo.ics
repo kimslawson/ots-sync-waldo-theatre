@@ -149,6 +149,16 @@ DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
  6abd438651ee69653223f563/tickets
 END:VEVENT
 BEGIN:VEVENT
+UID:6b256820d848285a304646dd@onthestage.tickets
+DTSTAMP:20261218T215956Z
+DTSTART:20270117T210000Z
+DTEND:20270117T230000Z
+SUMMARY:Live & Local
+LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
+DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
+ 6b21a0d2edaf42be964797ef/tickets
+END:VEVENT
+BEGIN:VEVENT
 UID:6ae0aedde405ef55a000649f@onthestage.tickets
 DTSTAMP:20261109T212755Z
 DTSTART:20270124T003000Z
@@ -268,6 +278,17 @@ SUMMARY:Windborne
 LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
 DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
  6b10994bbaad590b911822a1/tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:6b256b453b175107860b7ffb@onthestage.tickets
+DTSTAMP:20261218T215956Z
+DTSTART:20270717T190000Z
+DTEND:20270717T210000Z
+SUMMARY:Bonnie "Prince" Billy with Special Guests Tim Eriksen & Peter Irvin
+ e
+LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
+DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
+ 6afafe6ce495d416479f8f52/tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:6afdc012467b5ab3cf9a8e14@onthestage.tickets
