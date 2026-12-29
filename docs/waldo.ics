@@ -159,16 +159,6 @@ DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
  6b21a0d2edaf42be964797ef/tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:6ae0aedde405ef55a000649f@onthestage.tickets
-DTSTAMP:20261109T212755Z
-DTSTART:20270124T003000Z
-DTEND:20270124T023000Z
-SUMMARY:Late Nite Catechism
-LOCATION:The Waldo Theatre\, 916 Main Street\, Waldoboro\, ME 04572
-DESCRIPTION:Tickets: https://www.onthestage.tickets/show/the-waldo-theatre/
- 6adf8b431e0394c0602c501e/tickets
-END:VEVENT
-BEGIN:VEVENT
 UID:6ae9bb69185ff5584fdc1ece@onthestage.tickets
 DTSTAMP:20261109T212755Z
 DTSTART:20270131T003000Z
